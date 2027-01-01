@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "london4216-hue/Zoodo",
-  "collected_at": "2027-01-01T10:15:11.755488+00:00",
+  "collected_at": "2027-01-01T18:13:05.601151+00:00",
   "verification": "GITHUB_OBSERVED",
   "checks": {
     "workflow_runs": {
@@ -9,12 +9,48 @@
       "count": 30,
       "latest": [
         {
-          "id": 53124271575,
+          "id": 53178715215,
           "name": "Zoo evidence heartbeat",
           "status": "in_progress",
           "conclusion": null,
+          "created_at": "2027-01-01T18:13:00Z",
+          "updated_at": "2027-01-01T18:13:04Z",
+          "url": "https://github.com/london4216-hue/Zoodo/actions/runs/53178715215"
+        },
+        {
+          "id": 53175140639,
+          "name": "ZOO baseline - live backlog pulse",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2027-01-01T17:43:20Z",
+          "updated_at": "2027-01-01T17:43:32Z",
+          "url": "https://github.com/london4216-hue/Zoodo/actions/runs/53175140639"
+        },
+        {
+          "id": 53171478751,
+          "name": "ZOO baseline - live backlog pulse",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2027-01-01T17:13:30Z",
+          "updated_at": "2027-01-01T17:13:41Z",
+          "url": "https://github.com/london4216-hue/Zoodo/actions/runs/53171478751"
+        },
+        {
+          "id": 53151215369,
+          "name": "Local Automation Loop",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2027-01-01T14:22:43Z",
+          "updated_at": "2027-01-01T14:22:54Z",
+          "url": "https://github.com/london4216-hue/Zoodo/actions/runs/53151215369"
+        },
+        {
+          "id": 53124271575,
+          "name": "Zoo evidence heartbeat",
+          "status": "completed",
+          "conclusion": "success",
           "created_at": "2027-01-01T10:15:05Z",
-          "updated_at": "2027-01-01T10:15:09Z",
+          "updated_at": "2027-01-01T10:15:16Z",
           "url": "https://github.com/london4216-hue/Zoodo/actions/runs/53124271575"
         },
         {
@@ -106,42 +142,6 @@
           "created_at": "2026-12-31T19:53:39Z",
           "updated_at": "2026-12-31T19:53:48Z",
           "url": "https://github.com/london4216-hue/Zoodo/actions/runs/53028790071"
-        },
-        {
-          "id": 53001915662,
-          "name": "Zoo evidence heartbeat",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-31T16:43:34Z",
-          "updated_at": "2026-12-31T16:43:49Z",
-          "url": "https://github.com/london4216-hue/Zoodo/actions/runs/53001915662"
-        },
-        {
-          "id": 52991404968,
-          "name": "ZOO baseline - live backlog pulse",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-31T15:33:01Z",
-          "updated_at": "2026-12-31T15:33:19Z",
-          "url": "https://github.com/london4216-hue/Zoodo/actions/runs/52991404968"
-        },
-        {
-          "id": 52975863962,
-          "name": "Local Automation Loop",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-31T13:47:25Z",
-          "updated_at": "2026-12-31T13:47:40Z",
-          "url": "https://github.com/london4216-hue/Zoodo/actions/runs/52975863962"
-        },
-        {
-          "id": 52960890426,
-          "name": "ZOO baseline - live backlog pulse",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-31T12:01:31Z",
-          "updated_at": "2026-12-31T12:01:48Z",
-          "url": "https://github.com/london4216-hue/Zoodo/actions/runs/52960890426"
         }
       ]
     },
